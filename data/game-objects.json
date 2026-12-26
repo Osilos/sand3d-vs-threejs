@@ -1,0 +1,362 @@
+[
+  {
+    "id": "g01-wooden-kitchen-chair",
+    "prompt": "wooden kitchen chair",
+    "sand3d": {
+      "built": true,
+      "faces": 748
+    },
+    "threejs": {
+      "built": true,
+      "faces": 564
+    }
+  },
+  {
+    "id": "g02-round-wooden-table",
+    "prompt": "round wooden table on a single pedestal",
+    "sand3d": {
+      "built": true,
+      "faces": 2044
+    },
+    "threejs": {
+      "built": true,
+      "faces": 2176
+    }
+  },
+  {
+    "id": "g03-medieval-treasure-chest",
+    "prompt": "medieval treasure chest with iron bands",
+    "sand3d": {
+      "built": true,
+      "faces": 355
+    },
+    "threejs": {
+      "built": true,
+      "faces": 2368
+    }
+  },
+  {
+    "id": "g04-wooden-barrel-with",
+    "prompt": "wooden barrel with metal hoops",
+    "sand3d": {
+      "built": true,
+      "faces": 34568
+    },
+    "threejs": {
+      "built": true,
+      "faces": 9664
+    }
+  },
+  {
+    "id": "g05-wooden-shipping-crate",
+    "prompt": "wooden shipping crate",
+    "sand3d": {
+      "built": true,
+      "faces": 336
+    },
+    "threejs": {
+      "built": true,
+      "faces": 468
+    }
+  },
+  {
+    "id": "g06-street-lamp-post",
+    "prompt": "street lamp post",
+    "sand3d": {
+      "built": true,
+      "faces": 2496
+    },
+    "threejs": {
+      "built": true,
+      "faces": 2456
+    }
+  },
+  {
+    "id": "g07-red-fire-hydrant",
+    "prompt": "red fire hydrant",
+    "sand3d": {
+      "built": true,
+      "faces": 1796
+    },
+    "threejs": {
+      "built": true,
+      "faces": 2592
+    }
+  },
+  {
+    "id": "g08-park-bench-with",
+    "prompt": "park bench with wooden slats and cast iron legs",
+    "sand3d": {
+      "built": true,
+      "faces": 1448
+    },
+    "threejs": {
+      "built": true,
+      "faces": 276
+    }
+  },
+  {
+    "id": "g09-traffic-cone",
+    "prompt": "traffic cone",
+    "sand3d": {
+      "built": true,
+      "faces": 1536
+    },
+    "threejs": {
+      "built": true,
+      "faces": 972
+    }
+  },
+  {
+    "id": "g10-mailbox-on-a",
+    "prompt": "mailbox on a wooden post",
+    "sand3d": {
+      "built": true,
+      "faces": 128
+    },
+    "threejs": {
+      "built": true,
+      "faces": 216
+    }
+  },
+  {
+    "id": "g11-low-poly-pine-tree",
+    "prompt": "low-poly pine tree",
+    "sand3d": {
+      "built": true,
+      "faces": 98
+    },
+    "threejs": {
+      "built": true,
+      "faces": 96
+    }
+  },
+  {
+    "id": "g12-desert-cactus-with",
+    "prompt": "desert cactus with two arms",
+    "sand3d": {
+      "built": true,
+      "faces": 908
+    },
+    "threejs": {
+      "built": true,
+      "faces": 3568
+    }
+  },
+  {
+    "id": "g13-mossy-boulder",
+    "prompt": "mossy boulder",
+    "sand3d": {
+      "built": true,
+      "faces": 6804
+    },
+    "threejs": {
+      "built": true,
+      "faces": 6616
+    }
+  },
+  {
+    "id": "g14-mushroom-with-a",
+    "prompt": "mushroom with a red spotted cap",
+    "sand3d": {
+      "built": true,
+      "faces": 13400
+    },
+    "threejs": {
+      "built": true,
+      "faces": 4628
+    }
+  },
+  {
+    "id": "g15-knights-sword",
+    "prompt": "knight's sword",
+    "sand3d": {
+      "built": true,
+      "faces": 7512
+    },
+    "threejs": {
+      "built": true,
+      "faces": 4348
+    }
+  },
+  {
+    "id": "g16-round-wooden-shield",
+    "prompt": "round wooden shield with a metal rim",
+    "sand3d": {
+      "built": false,
+      "faces": null
+    },
+    "threejs": {
+      "built": true,
+      "faces": 6464
+    }
+  },
+  {
+    "id": "g17-potion-bottle-with",
+    "prompt": "potion bottle with a cork",
+    "sand3d": {
+      "built": true,
+      "faces": 3740
+    },
+    "threejs": {
+      "built": true,
+      "faces": 1664
+    }
+  },
+  {
+    "id": "g18-oil-lantern",
+    "prompt": "oil lantern",
+    "sand3d": {
+      "built": true,
+      "faces": 4226
+    },
+    "threejs": {
+      "built": true,
+      "faces": 3480
+    }
+  },
+  {
+    "id": "g19-small-sci-fi-space",
+    "prompt": "small sci-fi space fighter",
+    "sand3d": {
+      "built": true,
+      "faces": 4388
+    },
+    "threejs": {
+      "built": true,
+      "faces": 2432
+    }
+  },
+  {
+    "id": "g20-small-wooden-rowing",
+    "prompt": "small wooden rowing boat",
+    "sand3d": {
+      "built": true,
+      "faces": 446
+    },
+    "threejs": {
+      "built": true,
+      "faces": 2216
+    }
+  },
+  {
+    "id": "g21-cartoon-sedan-car",
+    "prompt": "cartoon sedan car",
+    "sand3d": {
+      "built": true,
+      "faces": 7166
+    },
+    "threejs": {
+      "built": true,
+      "faces": 2760
+    }
+  },
+  {
+    "id": "g22-wooden-bookshelf-filled",
+    "prompt": "wooden bookshelf filled with books",
+    "sand3d": {
+      "built": true,
+      "faces": 1412
+    },
+    "threejs": {
+      "built": true,
+      "faces": 1740
+    }
+  },
+  {
+    "id": "g23-adjustable-desk-lamp",
+    "prompt": "adjustable desk lamp",
+    "sand3d": {
+      "built": true,
+      "faces": 3282
+    },
+    "threejs": {
+      "built": true,
+      "faces": 4012
+    }
+  },
+  {
+    "id": "g24-teapot",
+    "prompt": "teapot",
+    "sand3d": {
+      "built": true,
+      "faces": 21314
+    },
+    "threejs": {
+      "built": true,
+      "faces": 5192
+    }
+  },
+  {
+    "id": "g25-blacksmiths-anvil",
+    "prompt": "blacksmith's anvil",
+    "sand3d": {
+      "built": true,
+      "faces": 15278
+    },
+    "threejs": {
+      "built": true,
+      "faces": 268
+    }
+  },
+  {
+    "id": "g26-stone-well-with",
+    "prompt": "stone well with a small roof and a bucket",
+    "sand3d": {
+      "built": true,
+      "faces": 2308
+    },
+    "threejs": {
+      "built": true,
+      "faces": 2744
+    }
+  },
+  {
+    "id": "g27-signpost-with-two",
+    "prompt": "signpost with two arrows",
+    "sand3d": {
+      "built": true,
+      "faces": 212
+    },
+    "threejs": {
+      "built": true,
+      "faces": 304
+    }
+  },
+  {
+    "id": "g28-campfire-with-logs",
+    "prompt": "campfire with logs in a ring of stones",
+    "sand3d": {
+      "built": true,
+      "faces": 79472
+    },
+    "threejs": {
+      "built": true,
+      "faces": 1800
+    }
+  },
+  {
+    "id": "g29-arcade-cabinet",
+    "prompt": "arcade cabinet",
+    "sand3d": {
+      "built": true,
+      "faces": 3988
+    },
+    "threejs": {
+      "built": true,
+      "faces": 1880
+    }
+  },
+  {
+    "id": "g30-potted-house-plant",
+    "prompt": "potted house plant",
+    "sand3d": {
+      "built": true,
+      "faces": 8088
+    },
+    "threejs": {
+      "built": true,
+      "faces": 3892
+    }
+  }
+]

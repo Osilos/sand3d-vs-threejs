@@ -1,0 +1,78 @@
+{
+  "measured_on": "2026-12-17",
+  "model": "Claude Haiku 5.5",
+  "effort": "medium",
+  "attempts_per_object": 1,
+  "game_objects": {
+    "n": 30,
+    "sand3d": {
+      "built": 29,
+      "median_seconds": 29,
+      "mean_cost_usd": 0.0036,
+      "median_output_tokens": 5900,
+      "median_program_kb": 1.6,
+      "documentation_tokens_in_prompt": 26000
+    },
+    "threejs": {
+      "built": 30,
+      "median_seconds": 15,
+      "mean_cost_usd": 0.0021,
+      "median_output_tokens": 3400,
+      "median_program_kb": 3.2,
+      "documentation_tokens_in_prompt": 0
+    }
+  },
+  "sand3d_bench": {
+    "n": 100,
+    "sample": "50 manufactured, 50 plants or rocks, drawn at random from the 600 items",
+    "metric": "F-score at 2%, failed build = 0",
+    "sand3d": {
+      "built": 92,
+      "f_score": 0.515,
+      "f_score_built_only": 0.56,
+      "median_faces": 5049
+    },
+    "threejs": {
+      "built": 99,
+      "f_score": 0.567,
+      "f_score_built_only": 0.572,
+      "median_faces": 2668
+    },
+    "difference": {
+      "mean": 0.051,
+      "ci95": [
+        0.01,
+        0.094
+      ],
+      "threejs_better": 55,
+      "sand3d_better": 33
+    },
+    "published_by_sandflow_same_items": [
+      {
+        "model": "GPT-6.2 Sol",
+        "language": "Blender Python",
+        "f_score": 0.725
+      },
+      {
+        "model": "Dust 9B",
+        "language": "sand3d",
+        "f_score": 0.657
+      },
+      {
+        "model": "Claude Opus 5.5",
+        "language": "Blender Python",
+        "f_score": 0.625
+      },
+      {
+        "model": "Dust 2B",
+        "language": "sand3d",
+        "f_score": 0.615
+      },
+      {
+        "model": "Kimi K3.1 Pro",
+        "language": "Blender Python",
+        "f_score": 0.573
+      }
+    ]
+  }
+}
