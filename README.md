@@ -66,7 +66,7 @@ I ran only the two Haiku lines. The other scores are published by Sandflow, on t
 - `renders/`: the 59 renders (three.js r187)
 - `examples/`: the only program I still have, in sand3d. Built and scored again with these scripts, it gets the same 0.403 as in the table
 
-Not included: the programs Haiku wrote and their meshes, except that one, because I didn't keep them. So the program sizes and the faces on the benchmark can be read here but not recomputed. Scores are stored with three decimals, so a recomputed average can differ by 0.001.
+Not included: the other programs Haiku wrote, and the meshes, because I didn't keep them. So the program sizes and the faces on the benchmark can be read here but not recomputed. Scores are stored with three decimals, so a recomputed average can differ by 0.001.
 
 ## Credits
 
