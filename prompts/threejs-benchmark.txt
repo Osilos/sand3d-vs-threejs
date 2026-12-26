@@ -1,0 +1,1 @@
+These four renders orbit one object (30° elevation, azimuths 45°, 135°, 225° and 315°). Write the three.js program that builds it.
