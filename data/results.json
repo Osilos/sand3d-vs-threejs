@@ -9,7 +9,7 @@
       "built": 29,
       "median_seconds": 29,
       "mean_cost_usd": 0.0036,
-      "median_output_tokens": 5900,
+      "median_output_tokens": 6200,
       "median_program_kb": 1.6,
       "documentation_tokens_in_prompt": 26000
     },
@@ -30,13 +30,43 @@
       "built": 92,
       "f_score": 0.515,
       "f_score_built_only": 0.56,
-      "median_faces": 5049
+      "median_faces": 5049,
+      "median_seconds": 20,
+      "mean_cost_usd": 0.0026,
+      "median_output_tokens": 3900,
+      "by_category": {
+        "manufactured": {
+          "built": 46,
+          "f_score": 0.533,
+          "f_score_built_only": 0.58
+        },
+        "organic": {
+          "built": 46,
+          "f_score": 0.497,
+          "f_score_built_only": 0.541
+        }
+      }
     },
     "threejs": {
       "built": 99,
       "f_score": 0.567,
       "f_score_built_only": 0.572,
-      "median_faces": 2668
+      "median_faces": 2668,
+      "median_seconds": 15,
+      "mean_cost_usd": 0.0019,
+      "median_output_tokens": 3200,
+      "by_category": {
+        "manufactured": {
+          "built": 50,
+          "f_score": 0.574,
+          "f_score_built_only": 0.574
+        },
+        "organic": {
+          "built": 49,
+          "f_score": 0.559,
+          "f_score_built_only": 0.571
+        }
+      }
     },
     "difference": {
       "mean": 0.051,
@@ -45,7 +75,17 @@
         0.094
       ],
       "threejs_better": 55,
-      "sand3d_better": 33
+      "sand3d_better": 33,
+      "ties": 12,
+      "tie_threshold": 0.02
+    },
+    "difference_built_in_both": {
+      "n": 91,
+      "mean": 0.02,
+      "ci95": [
+        -0.016,
+        0.054
+      ]
     },
     "published_by_sandflow_same_items": [
       {

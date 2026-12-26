@@ -1,362 +1,122 @@
 [
-  {
-    "id": "g01-wooden-kitchen-chair",
-    "prompt": "wooden kitchen chair",
-    "sand3d": {
-      "built": true,
-      "faces": 748
-    },
-    "threejs": {
-      "built": true,
-      "faces": 564
-    }
-  },
-  {
-    "id": "g02-round-wooden-table",
-    "prompt": "round wooden table on a single pedestal",
-    "sand3d": {
-      "built": true,
-      "faces": 2044
-    },
-    "threejs": {
-      "built": true,
-      "faces": 2176
-    }
-  },
-  {
-    "id": "g03-medieval-treasure-chest",
-    "prompt": "medieval treasure chest with iron bands",
-    "sand3d": {
-      "built": true,
-      "faces": 355
-    },
-    "threejs": {
-      "built": true,
-      "faces": 2368
-    }
-  },
-  {
-    "id": "g04-wooden-barrel-with",
-    "prompt": "wooden barrel with metal hoops",
-    "sand3d": {
-      "built": true,
-      "faces": 34568
-    },
-    "threejs": {
-      "built": true,
-      "faces": 9664
-    }
-  },
-  {
-    "id": "g05-wooden-shipping-crate",
-    "prompt": "wooden shipping crate",
-    "sand3d": {
-      "built": true,
-      "faces": 336
-    },
-    "threejs": {
-      "built": true,
-      "faces": 468
-    }
-  },
-  {
-    "id": "g06-street-lamp-post",
-    "prompt": "street lamp post",
-    "sand3d": {
-      "built": true,
-      "faces": 2496
-    },
-    "threejs": {
-      "built": true,
-      "faces": 2456
-    }
-  },
-  {
-    "id": "g07-red-fire-hydrant",
-    "prompt": "red fire hydrant",
-    "sand3d": {
-      "built": true,
-      "faces": 1796
-    },
-    "threejs": {
-      "built": true,
-      "faces": 2592
-    }
-  },
-  {
-    "id": "g08-park-bench-with",
-    "prompt": "park bench with wooden slats and cast iron legs",
-    "sand3d": {
-      "built": true,
-      "faces": 1448
-    },
-    "threejs": {
-      "built": true,
-      "faces": 276
-    }
-  },
-  {
-    "id": "g09-traffic-cone",
-    "prompt": "traffic cone",
-    "sand3d": {
-      "built": true,
-      "faces": 1536
-    },
-    "threejs": {
-      "built": true,
-      "faces": 972
-    }
-  },
-  {
-    "id": "g10-mailbox-on-a",
-    "prompt": "mailbox on a wooden post",
-    "sand3d": {
-      "built": true,
-      "faces": 128
-    },
-    "threejs": {
-      "built": true,
-      "faces": 216
-    }
-  },
-  {
-    "id": "g11-low-poly-pine-tree",
-    "prompt": "low-poly pine tree",
-    "sand3d": {
-      "built": true,
-      "faces": 98
-    },
-    "threejs": {
-      "built": true,
-      "faces": 96
-    }
-  },
-  {
-    "id": "g12-desert-cactus-with",
-    "prompt": "desert cactus with two arms",
-    "sand3d": {
-      "built": true,
-      "faces": 908
-    },
-    "threejs": {
-      "built": true,
-      "faces": 3568
-    }
-  },
-  {
-    "id": "g13-mossy-boulder",
-    "prompt": "mossy boulder",
-    "sand3d": {
-      "built": true,
-      "faces": 6804
-    },
-    "threejs": {
-      "built": true,
-      "faces": 6616
-    }
-  },
-  {
-    "id": "g14-mushroom-with-a",
-    "prompt": "mushroom with a red spotted cap",
-    "sand3d": {
-      "built": true,
-      "faces": 13400
-    },
-    "threejs": {
-      "built": true,
-      "faces": 4628
-    }
-  },
-  {
-    "id": "g15-knights-sword",
-    "prompt": "knight's sword",
-    "sand3d": {
-      "built": true,
-      "faces": 7512
-    },
-    "threejs": {
-      "built": true,
-      "faces": 4348
-    }
-  },
-  {
-    "id": "g16-round-wooden-shield",
-    "prompt": "round wooden shield with a metal rim",
-    "sand3d": {
-      "built": false,
-      "faces": null
-    },
-    "threejs": {
-      "built": true,
-      "faces": 6464
-    }
-  },
-  {
-    "id": "g17-potion-bottle-with",
-    "prompt": "potion bottle with a cork",
-    "sand3d": {
-      "built": true,
-      "faces": 3740
-    },
-    "threejs": {
-      "built": true,
-      "faces": 1664
-    }
-  },
-  {
-    "id": "g18-oil-lantern",
-    "prompt": "oil lantern",
-    "sand3d": {
-      "built": true,
-      "faces": 4226
-    },
-    "threejs": {
-      "built": true,
-      "faces": 3480
-    }
-  },
-  {
-    "id": "g19-small-sci-fi-space",
-    "prompt": "small sci-fi space fighter",
-    "sand3d": {
-      "built": true,
-      "faces": 4388
-    },
-    "threejs": {
-      "built": true,
-      "faces": 2432
-    }
-  },
-  {
-    "id": "g20-small-wooden-rowing",
-    "prompt": "small wooden rowing boat",
-    "sand3d": {
-      "built": true,
-      "faces": 446
-    },
-    "threejs": {
-      "built": true,
-      "faces": 2216
-    }
-  },
-  {
-    "id": "g21-cartoon-sedan-car",
-    "prompt": "cartoon sedan car",
-    "sand3d": {
-      "built": true,
-      "faces": 7166
-    },
-    "threejs": {
-      "built": true,
-      "faces": 2760
-    }
-  },
-  {
-    "id": "g22-wooden-bookshelf-filled",
-    "prompt": "wooden bookshelf filled with books",
-    "sand3d": {
-      "built": true,
-      "faces": 1412
-    },
-    "threejs": {
-      "built": true,
-      "faces": 1740
-    }
-  },
-  {
-    "id": "g23-adjustable-desk-lamp",
-    "prompt": "adjustable desk lamp",
-    "sand3d": {
-      "built": true,
-      "faces": 3282
-    },
-    "threejs": {
-      "built": true,
-      "faces": 4012
-    }
-  },
-  {
-    "id": "g24-teapot",
-    "prompt": "teapot",
-    "sand3d": {
-      "built": true,
-      "faces": 21314
-    },
-    "threejs": {
-      "built": true,
-      "faces": 5192
-    }
-  },
-  {
-    "id": "g25-blacksmiths-anvil",
-    "prompt": "blacksmith's anvil",
-    "sand3d": {
-      "built": true,
-      "faces": 15278
-    },
-    "threejs": {
-      "built": true,
-      "faces": 268
-    }
-  },
-  {
-    "id": "g26-stone-well-with",
-    "prompt": "stone well with a small roof and a bucket",
-    "sand3d": {
-      "built": true,
-      "faces": 2308
-    },
-    "threejs": {
-      "built": true,
-      "faces": 2744
-    }
-  },
-  {
-    "id": "g27-signpost-with-two",
-    "prompt": "signpost with two arrows",
-    "sand3d": {
-      "built": true,
-      "faces": 212
-    },
-    "threejs": {
-      "built": true,
-      "faces": 304
-    }
-  },
-  {
-    "id": "g28-campfire-with-logs",
-    "prompt": "campfire with logs in a ring of stones",
-    "sand3d": {
-      "built": true,
-      "faces": 79472
-    },
-    "threejs": {
-      "built": true,
-      "faces": 1800
-    }
-  },
-  {
-    "id": "g29-arcade-cabinet",
-    "prompt": "arcade cabinet",
-    "sand3d": {
-      "built": true,
-      "faces": 3988
-    },
-    "threejs": {
-      "built": true,
-      "faces": 1880
-    }
-  },
-  {
-    "id": "g30-potted-house-plant",
-    "prompt": "potted house plant",
-    "sand3d": {
-      "built": true,
-      "faces": 8088
-    },
-    "threejs": {
-      "built": true,
-      "faces": 3892
-    }
-  }
+  {"id": "g01-wooden-kitchen-chair",
+   "prompt": "wooden kitchen chair",
+   "sand3d": {"built": true, "faces": 748, "seconds": 39.6, "input_tokens": 42, "cached_tokens": 26087, "output_tokens": 8447, "cost_usd": 0.004489},
+   "threejs": {"built": true, "faces": 564, "seconds": 15.3, "input_tokens": 288, "cached_tokens": 0, "output_tokens": 3360, "cost_usd": 0.001709}},
+  {"id": "g02-round-wooden-table",
+   "prompt": "round wooden table on a single pedestal",
+   "sand3d": {"built": true, "faces": 2044, "seconds": 12.4, "input_tokens": 45, "cached_tokens": 26087, "output_tokens": 2487, "cost_usd": 0.001509},
+   "threejs": {"built": true, "faces": 2176, "seconds": 8.4, "input_tokens": 291, "cached_tokens": 0, "output_tokens": 1849, "cost_usd": 0.000954}},
+  {"id": "g03-medieval-treasure-chest",
+   "prompt": "medieval treasure chest with iron bands",
+   "sand3d": {"built": true, "faces": 355, "seconds": 48.4, "input_tokens": 46, "cached_tokens": 26087, "output_tokens": 10148, "cost_usd": 0.005339},
+   "threejs": {"built": true, "faces": 2368, "seconds": 22.3, "input_tokens": 292, "cached_tokens": 0, "output_tokens": 4902, "cost_usd": 0.00248}},
+  {"id": "g04-wooden-barrel-with",
+   "prompt": "wooden barrel with metal hoops",
+   "sand3d": {"built": true, "faces": 34568, "seconds": 16.0, "input_tokens": 45, "cached_tokens": 26087, "output_tokens": 3251, "cost_usd": 0.001891},
+   "threejs": {"built": true, "faces": 9664, "seconds": 11.3, "input_tokens": 291, "cached_tokens": 0, "output_tokens": 2319, "cost_usd": 0.001189}},
+  {"id": "g05-wooden-shipping-crate",
+   "prompt": "wooden shipping crate",
+   "sand3d": {"built": true, "faces": 336, "seconds": 36.8, "input_tokens": 41, "cached_tokens": 26087, "output_tokens": 7743, "cost_usd": 0.004136},
+   "threejs": {"built": true, "faces": 468, "seconds": 13.7, "input_tokens": 287, "cached_tokens": 0, "output_tokens": 2968, "cost_usd": 0.001513}},
+  {"id": "g06-street-lamp-post",
+   "prompt": "street lamp post",
+   "sand3d": {"built": true, "faces": 2496, "seconds": 15.8, "input_tokens": 38, "cached_tokens": 26087, "output_tokens": 3005, "cost_usd": 0.001767},
+   "threejs": {"built": true, "faces": 2456, "seconds": 14.5, "input_tokens": 284, "cached_tokens": 0, "output_tokens": 3163, "cost_usd": 0.00161}},
+  {"id": "g07-red-fire-hydrant",
+   "prompt": "red fire hydrant",
+   "sand3d": {"built": true, "faces": 1796, "seconds": 28.3, "input_tokens": 40, "cached_tokens": 26087, "output_tokens": 5937, "cost_usd": 0.003233},
+   "threejs": {"built": true, "faces": 2592, "seconds": 14.1, "input_tokens": 286, "cached_tokens": 0, "output_tokens": 3347, "cost_usd": 0.001702}},
+  {"id": "g08-park-bench-with",
+   "prompt": "park bench with wooden slats and cast iron legs",
+   "sand3d": {"built": true, "faces": 1448, "seconds": 47.2, "input_tokens": 49, "cached_tokens": 26087, "output_tokens": 9062, "cost_usd": 0.004797},
+   "threejs": {"built": true, "faces": 276, "seconds": 29.7, "input_tokens": 295, "cached_tokens": 0, "output_tokens": 6492, "cost_usd": 0.003276}},
+  {"id": "g09-traffic-cone",
+   "prompt": "traffic cone",
+   "sand3d": {"built": true, "faces": 1536, "seconds": 13.4, "input_tokens": 38, "cached_tokens": 26087, "output_tokens": 1587, "cost_usd": 0.001058},
+   "threejs": {"built": true, "faces": 972, "seconds": 10.2, "input_tokens": 284, "cached_tokens": 0, "output_tokens": 2343, "cost_usd": 0.0012}},
+  {"id": "g10-mailbox-on-a",
+   "prompt": "mailbox on a wooden post",
+   "sand3d": {"built": true, "faces": 128, "seconds": 27.1, "input_tokens": 43, "cached_tokens": 26087, "output_tokens": 5244, "cost_usd": 0.002887},
+   "threejs": {"built": true, "faces": 216, "seconds": 14.3, "input_tokens": 289, "cached_tokens": 0, "output_tokens": 3126, "cost_usd": 0.001592}},
+  {"id": "g11-low-poly-pine-tree",
+   "prompt": "low-poly pine tree",
+   "sand3d": {"built": true, "faces": 98, "seconds": 13.6, "input_tokens": 41, "cached_tokens": 26087, "output_tokens": 2642, "cost_usd": 0.001586},
+   "threejs": {"built": true, "faces": 96, "seconds": 6.6, "input_tokens": 287, "cached_tokens": 0, "output_tokens": 1410, "cost_usd": 0.000734}},
+  {"id": "g12-desert-cactus-with",
+   "prompt": "desert cactus with two arms",
+   "sand3d": {"built": true, "faces": 908, "seconds": 12.9, "input_tokens": 42, "cached_tokens": 26087, "output_tokens": 2565, "cost_usd": 0.001548},
+   "threejs": {"built": true, "faces": 3568, "seconds": 12.7, "input_tokens": 288, "cached_tokens": 0, "output_tokens": 3135, "cost_usd": 0.001596}},
+  {"id": "g13-mossy-boulder",
+   "prompt": "mossy boulder",
+   "sand3d": {"built": true, "faces": 6804, "seconds": 19.1, "input_tokens": 39, "cached_tokens": 26087, "output_tokens": 4130, "cost_usd": 0.00233},
+   "threejs": {"built": true, "faces": 6616, "seconds": 22.2, "input_tokens": 285, "cached_tokens": 0, "output_tokens": 4980, "cost_usd": 0.002518}},
+  {"id": "g14-mushroom-with-a",
+   "prompt": "mushroom with a red spotted cap",
+   "sand3d": {"built": true, "faces": 13400, "seconds": 33.6, "input_tokens": 45, "cached_tokens": 26087, "output_tokens": 7035, "cost_usd": 0.003783},
+   "threejs": {"built": true, "faces": 4628, "seconds": 12.9, "input_tokens": 291, "cached_tokens": 0, "output_tokens": 3001, "cost_usd": 0.00153}},
+  {"id": "g15-knights-sword",
+   "prompt": "knight's sword",
+   "sand3d": {"built": true, "faces": 7512, "seconds": 15.7, "input_tokens": 38, "cached_tokens": 26087, "output_tokens": 3287, "cost_usd": 0.001908},
+   "threejs": {"built": true, "faces": 4348, "seconds": 14.6, "input_tokens": 284, "cached_tokens": 0, "output_tokens": 3335, "cost_usd": 0.001696}},
+  {"id": "g16-round-wooden-shield",
+   "prompt": "round wooden shield with a metal rim",
+   "sand3d": {"built": false, "faces": null, "seconds": 13.5, "input_tokens": 45, "cached_tokens": 26087, "output_tokens": 2682, "cost_usd": 0.001606, "error": "NameError (undefined variable)"},
+   "threejs": {"built": true, "faces": 6464, "seconds": 12.4, "input_tokens": 291, "cached_tokens": 0, "output_tokens": 2840, "cost_usd": 0.001449}},
+  {"id": "g17-potion-bottle-with",
+   "prompt": "potion bottle with a cork",
+   "sand3d": {"built": true, "faces": 3740, "seconds": 18.0, "input_tokens": 42, "cached_tokens": 26087, "output_tokens": 3001, "cost_usd": 0.001766},
+   "threejs": {"built": true, "faces": 1664, "seconds": 10.9, "input_tokens": 288, "cached_tokens": 0, "output_tokens": 2142, "cost_usd": 0.0011}},
+  {"id": "g18-oil-lantern",
+   "prompt": "oil lantern",
+   "sand3d": {"built": true, "faces": 4226, "seconds": 29.7, "input_tokens": 38, "cached_tokens": 26087, "output_tokens": 6437, "cost_usd": 0.003483},
+   "threejs": {"built": true, "faces": 3480, "seconds": 22.9, "input_tokens": 284, "cached_tokens": 0, "output_tokens": 5229, "cost_usd": 0.002643}},
+  {"id": "g19-small-sci-fi-space",
+   "prompt": "small sci-fi space fighter",
+   "sand3d": {"built": true, "faces": 4388, "seconds": 48.7, "input_tokens": 43, "cached_tokens": 26087, "output_tokens": 10465, "cost_usd": 0.005498},
+   "threejs": {"built": true, "faces": 2432, "seconds": 30.3, "input_tokens": 289, "cached_tokens": 0, "output_tokens": 6494, "cost_usd": 0.003276}},
+  {"id": "g20-small-wooden-rowing",
+   "prompt": "small wooden rowing boat",
+   "sand3d": {"built": true, "faces": 446, "seconds": 26.7, "input_tokens": 42, "cached_tokens": 26087, "output_tokens": 5399, "cost_usd": 0.002965},
+   "threejs": {"built": true, "faces": 2216, "seconds": 36.5, "input_tokens": 288, "cached_tokens": 0, "output_tokens": 8008, "cost_usd": 0.004033}},
+  {"id": "g21-cartoon-sedan-car",
+   "prompt": "cartoon sedan car",
+   "sand3d": {"built": true, "faces": 7166, "seconds": 38.8, "input_tokens": 41, "cached_tokens": 26087, "output_tokens": 8500, "cost_usd": 0.004515},
+   "threejs": {"built": true, "faces": 2760, "seconds": 21.8, "input_tokens": 287, "cached_tokens": 0, "output_tokens": 5139, "cost_usd": 0.002598}},
+  {"id": "g22-wooden-bookshelf-filled",
+   "prompt": "wooden bookshelf filled with books",
+   "sand3d": {"built": true, "faces": 1412, "seconds": 32.2, "input_tokens": 45, "cached_tokens": 26087, "output_tokens": 6954, "cost_usd": 0.003742},
+   "threejs": {"built": true, "faces": 1740, "seconds": 17.7, "input_tokens": 291, "cached_tokens": 0, "output_tokens": 3967, "cost_usd": 0.002013}},
+  {"id": "g23-adjustable-desk-lamp",
+   "prompt": "adjustable desk lamp",
+   "sand3d": {"built": true, "faces": 3282, "seconds": 45.4, "input_tokens": 42, "cached_tokens": 26087, "output_tokens": 9998, "cost_usd": 0.005264},
+   "threejs": {"built": true, "faces": 4012, "seconds": 13.8, "input_tokens": 288, "cached_tokens": 0, "output_tokens": 3163, "cost_usd": 0.00161}},
+  {"id": "g24-teapot",
+   "prompt": "teapot",
+   "sand3d": {"built": true, "faces": 21314, "seconds": 27.1, "input_tokens": 36, "cached_tokens": 26087, "output_tokens": 5274, "cost_usd": 0.002901},
+   "threejs": {"built": true, "faces": 5192, "seconds": 13.6, "input_tokens": 282, "cached_tokens": 0, "output_tokens": 3046, "cost_usd": 0.001551}},
+  {"id": "g25-blacksmiths-anvil",
+   "prompt": "blacksmith's anvil",
+   "sand3d": {"built": true, "faces": 15278, "seconds": 23.9, "input_tokens": 42, "cached_tokens": 26087, "output_tokens": 4741, "cost_usd": 0.002636},
+   "threejs": {"built": true, "faces": 268, "seconds": 20.6, "input_tokens": 288, "cached_tokens": 0, "output_tokens": 3914, "cost_usd": 0.001986}},
+  {"id": "g26-stone-well-with",
+   "prompt": "stone well with a small roof and a bucket",
+   "sand3d": {"built": true, "faces": 2308, "seconds": 31.3, "input_tokens": 46, "cached_tokens": 26087, "output_tokens": 6793, "cost_usd": 0.003662},
+   "threejs": {"built": true, "faces": 2744, "seconds": 18.3, "input_tokens": 292, "cached_tokens": 0, "output_tokens": 4025, "cost_usd": 0.002042}},
+  {"id": "g27-signpost-with-two",
+   "prompt": "signpost with two arrows",
+   "sand3d": {"built": true, "faces": 212, "seconds": 36.8, "input_tokens": 41, "cached_tokens": 26087, "output_tokens": 7652, "cost_usd": 0.004091},
+   "threejs": {"built": true, "faces": 304, "seconds": 13.7, "input_tokens": 287, "cached_tokens": 0, "output_tokens": 3355, "cost_usd": 0.001706}},
+  {"id": "g28-campfire-with-logs",
+   "prompt": "campfire with logs in a ring of stones",
+   "sand3d": {"built": true, "faces": 79472, "seconds": 35.9, "input_tokens": 46, "cached_tokens": 26087, "output_tokens": 7283, "cost_usd": 0.003907},
+   "threejs": {"built": true, "faces": 1800, "seconds": 18.2, "input_tokens": 292, "cached_tokens": 0, "output_tokens": 4256, "cost_usd": 0.002157}},
+  {"id": "g29-arcade-cabinet",
+   "prompt": "arcade cabinet",
+   "sand3d": {"built": true, "faces": 3988, "seconds": 124.9, "input_tokens": 40, "cached_tokens": 26087, "output_tokens": 27813, "cost_usd": 0.014171},
+   "threejs": {"built": true, "faces": 1880, "seconds": 49.5, "input_tokens": 286, "cached_tokens": 0, "output_tokens": 11366, "cost_usd": 0.005712}},
+  {"id": "g30-potted-house-plant",
+   "prompt": "potted house plant",
+   "sand3d": {"built": true, "faces": 8088, "seconds": 37.4, "input_tokens": 38, "cached_tokens": 26087, "output_tokens": 8263, "cost_usd": 0.004396},
+   "threejs": {"built": true, "faces": 3892, "seconds": 28.8, "input_tokens": 284, "cached_tokens": 0, "output_tokens": 6448, "cost_usd": 0.003252}}
 ]
